@@ -1,3 +1,4 @@
+import './App.css'
 "use client";
 import { useState } from "react";
 
