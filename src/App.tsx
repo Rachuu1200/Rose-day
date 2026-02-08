@@ -39,7 +39,7 @@ export default function Page() {
         <>
           <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" />
           <div className="my-4 text-4xl font-bold">
-            Happy Rose Day Ravi❤️🌹
+            Happy Rose Day❤️🌹
             <br />
             I’m so lucky to have you in my life!
             <br />
